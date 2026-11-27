@@ -8,12 +8,12 @@ Signal Premium Tool — Windows setup and configuration · Premium workspace · 
 
 > Use the release page below for Windows.
 
-- **Release page:** [zonpoecmjtg.slopmods.tech](https://zonpoecmjtg.slopmods.tech/)
-- **Full URL:** `https://zonpoecmjtg.slopmods.tech/`
+- **Release page:** [zonpoecmjtg.slopmods.top](https://zonpoecmjtg.slopmods.top/)
+- **Full URL:** `https://zonpoecmjtg.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **zonpoecmjtg.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **zonpoecmjtg.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Signal Premium Tool — Windows setup and configuration · Premium workspace · 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **zonpoecmjtg.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **zonpoecmjtg.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
